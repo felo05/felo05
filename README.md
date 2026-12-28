@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Felopatear 👋
 
-<!--
-**felo05/felo05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer and Flutter developer in Cairo, Egypt.
 
-Here are some ideas to get you started:
+- 📱 Four apps live on the App Store and Google Play
+- 🏢 Part-time at K's Software House and Flexana
+- 🎓 Computer Science student at Fayoum University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured project:** [Greener](https://github.com/felo05/Greener), an AI plant care app with 200+ tests
+
+**I work with:** Flutter, Dart, Firebase, Node.js, React, MySQL
+
+📫 [LinkedIn](https://www.linkedin.com/in/felopatear-alaa-655b212a5/) · feloalaa50@gmail.com
